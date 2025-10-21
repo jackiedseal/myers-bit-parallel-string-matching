@@ -1,0 +1,13 @@
+# Build artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Build directory
+build/
+
+# Compiled executables
+simple_search
